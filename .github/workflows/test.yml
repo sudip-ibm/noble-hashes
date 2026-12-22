@@ -3,7 +3,8 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch: 
 jobs:
   test-ts:
     name: jsbt v0.7.3
-    uses: paulmillr/jsbt/.github/workflows/test.yml@ea98cf3c7650b3bddefaffd51576587d4f66aef4
+    uses: sudip-ibm/jsbt/.github/workflows/test.yml@bc815bb1b30dfe1043a4844ddbef0d721ba568d1
