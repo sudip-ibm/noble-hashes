@@ -11,4 +11,4 @@ jobs:
     with:
       os: '["s390x"]'
       runs-on: s390x
-      node-only: false
+      node-only: true
